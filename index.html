@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>p5.js 작품 갤러리</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Poppins:wght@600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <p class="eyebrow">p5.js Creative Coding</p>
+    <h1>나의 p5.js 작품 갤러리</h1>
+    <p class="intro">
+      도형으로 그린 정적인 그림과, 코드로 살아 움직이는 동적인 버전을 한자리에 모았습니다.<br />
+      왼쪽은 <strong>정적</strong>, 오른쪽은 <strong>동적</strong> 작품이며, 카드를 누르면 원본 크기로 열립니다.
+    </p>
+  </header>
+
+  <main id="projects">
+
+    <a class="card" href="sample1/index.html" target="_blank" rel="noopener">
+      <div class="frame">
+        <iframe src="sample1/index.html" scrolling="no" loading="lazy"></iframe>
+        <span class="overlay"></span>
+      </div>
+      <div class="caption">
+        <span class="num">과제 1</span>
+        <span class="name">추상화</span>
+        <span class="badge static">정적</span>
+      </div>
+    </a>
+
+    <a class="card" href="sample4/index.html" target="_blank" rel="noopener">
+      <div class="frame">
+        <iframe src="sample4/index.html" scrolling="no" loading="lazy"></iframe>
+        <span class="overlay"></span>
+      </div>
+      <div class="caption">
+        <span class="num">과제 4</span>
+        <span class="name">움직이는 추상화</span>
+        <span class="badge motion">동적</span>
+      </div>
+    </a>
+
+    <a class="card" href="sample2/index.html" target="_blank" rel="noopener">
+      <div class="frame">
+        <iframe src="sample2/index.html" scrolling="no" loading="lazy"></iframe>
+        <span class="overlay"></span>
+      </div>
+      <div class="caption">
+        <span class="num">과제 2</span>
+        <span class="name">캐리커쳐</span>
+        <span class="badge static">정적</span>
+      </div>
+    </a>
+
+    <a class="card" href="sample3/index.html" target="_blank" rel="noopener">
+      <div class="frame">
+        <iframe src="sample3/index.html" scrolling="no" loading="lazy"></iframe>
+        <span class="overlay"></span>
+      </div>
+      <div class="caption">
+        <span class="num">과제 3</span>
+        <span class="name">움직이는 캐리커쳐</span>
+        <span class="badge motion">동적</span>
+      </div>
+    </a>
+
+  </main>
+
+  <footer class="foot">
+    <span>made with p5.js</span>
+  </footer>
+
+</body>
+</html>
